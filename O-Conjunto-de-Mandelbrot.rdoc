@@ -1,4 +1,4 @@
-## O que é o Conjunto de Mandelbrot
+== O que é o Conjunto de Mandelbrot
 
 	É um fractal definido por um conjunto de pontos c no plano complexo, onde cada número deve ser iterado a fim de "testá-lo" se ele tende ao infinito, onde z começa em 0.
 
@@ -18,6 +18,6 @@ f(0) = 0² - 1  ➔  f(-1) = -1² +- 1 ➔  f(0) = 0² - 1➔ f(-1).
 
 	Temos um loop!, ótimo é o primeiro número que encontramos que não tende ao infinito, podemos dizer então que considerando os números reais, números maiores que 2 ou menos que -2 já não vão ser aqueles que nós procuramos, eles já tendem ao infinito por terem a base 2, então podemos declarar um regra que encontramos, que esse número tem que ser: -2 > x < 2. Esses números como -1 que ficam em loop são muito mais comuns no conjunto dos números complexos, por isso que nós o usamos (iria ficar muito sem graça só usando os números reais). 
 
-![](http://www.fractal.org/Bewustzijns-Besturings-Model/Image115.gif)
+http://www.fractal.org/Bewustzijns-Besturings-Model/Image115.gif
 
-         Portanto a figura que você vê do conjunto de Mandelbrot nada mais é que um conjunto de todos os pontos testados por aquela função, podemos dizer que os pontos pretos são os que mais demoram ou chegam ao limite máximo de iterações e os pontos brancos que estouram muito rápido, e um gradiente é formado entre branco e preto daqueles que “quase” chegaram no limite. (Que limite?, claramente você não pode ficar iterando cada ponto infinitamente =( , aumentando o limite de iterações você consegue ir cada vez mais fundo! experimente começar iterando 80x!
+Portanto a figura que você vê do conjunto de Mandelbrot nada mais é que um conjunto de todos os pontos testados por aquela função, podemos dizer que os pontos pretos são os que mais demoram ou chegam ao limite máximo de iterações e os pontos brancos que estouram muito rápido, e um gradiente é formado entre branco e preto daqueles que “quase” chegaram no limite. (Que limite?, claramente você não pode ficar iterando cada ponto infinitamente =( , aumentando o limite de iterações você consegue ir cada vez mais fundo! experimente começar iterando 80x!
