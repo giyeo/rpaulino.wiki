@@ -21,3 +21,9 @@ f(0) = 0² - 1  ➔  f(-1) = -1² +- 1 ➔  f(0) = 0² - 1➔ f(-1).
 http://www.fractal.org/Bewustzijns-Besturings-Model/Image115.gif
 
 Portanto a figura que você vê do conjunto de Mandelbrot nada mais é que um conjunto de todos os pontos testados por aquela função, podemos dizer que os pontos pretos são os que mais demoram ou chegam ao limite máximo de iterações e os pontos brancos que estouram muito rápido, e um gradiente é formado entre branco e preto daqueles que “quase” chegaram no limite. (Que limite?, claramente você não pode ficar iterando cada ponto infinitamente =( , aumentando o limite de iterações você consegue ir cada vez mais fundo! experimente começar iterando 80x!
+
+Videos Explicando com paixão (em inglês):
+https://www.youtube.com/watch?v=NGMRB4O922I&ab_channel=Numberphile
+https://www.youtube.com/watch?v=FFftmWSzgmk&t=4s&ab_channel=Numberphile
+https://www.youtube.com/watch?v=MwjsO6aniig&t=796s&ab_channel=D%21NG
+https://www.youtube.com/watch?v=ovJcsL7vyrk&ab_channel=Veritasium
